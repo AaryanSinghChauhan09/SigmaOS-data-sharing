@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** No GitHub description is set; component scope remains unclassified.
+- **Description:** Data sharing model.
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-data-sharing` · Version `0.1.0` · Kind `data_engineering` · Category `Data Engineering`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

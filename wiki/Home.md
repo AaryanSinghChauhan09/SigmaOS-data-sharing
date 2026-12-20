@@ -1,6 +1,6 @@
 # SigmaOS-data-sharing
 
-No GitHub description is set; component scope remains unclassified.
+Data sharing model.
 
 ## Overview
 
