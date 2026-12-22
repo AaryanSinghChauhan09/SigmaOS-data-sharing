@@ -4,7 +4,7 @@ Data sharing model
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-data-sharing`
 - **Maturity:** Implemented
 - **Language:** rust
 
